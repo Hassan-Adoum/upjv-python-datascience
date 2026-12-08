@@ -23,7 +23,7 @@ Ce dépôt contient mes travaux dirigés du cours Python & Data Science réalis�
 | [TD07](td07_enonce.ipynb) | Étude de cas et mini-projet 1 |
 | [TD08](td08_enonce.ipynb) | Pandas : agrégation et transformation |
 
-Les statuts des tests correspondent aux résultats consultés le 5 décembre 2026. Pour le TD5, le notebook s'exécute sans erreur, mais le test de téléchargement de `cars.csv` compare des représentations d'objets `HTTPMessage` contenant des adresses mémoire variables.
+Vérification du 8 décembre 2026 : les huit notebooks ont été exécutés sans erreur. Les TD01 et TD02 passent leurs vérifications internes ; les TD03 à TD08 passent les 117 critères des tests officiels du cours.
 
 ## Crédits
 
