@@ -74,7 +74,7 @@ jobs:
           git add td02_enonce.ipynb td03_enonce.ipynb td04_enonce.ipynb td05_enonce.ipynb
           if ! git diff --cached --quiet; then
             git commit -m "Add files via upload" -m "Réexécution et validation des notebooks, sans changer les réponses."
-            git push
+            git push origin HEAD:refs/heads/audit-notebooks
           fi
           if [ -s /tmp/audit_failures ]; then
             cat /tmp/audit_failures
